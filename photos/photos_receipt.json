@@ -1,0 +1,55 @@
+{
+ "slug": "grampys-bakery",
+ "biz": "Grampy's Bakery",
+ "matched_name": "Grampy's Bakery",
+ "matched_addr": "1406 Griffin Rd, Leesburg, FL 34748",
+ "fid": "0x88e7c100a7780905:0x3ed2fa3dfa6fc347",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:23:09-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 255798,
+   "w": 900,
+   "h": 675,
+   "sha256": "f47342e3abe09c04"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 137120,
+   "w": 900,
+   "h": 675,
+   "sha256": "4cc082ed8cc43296"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 148701,
+   "w": 900,
+   "h": 675,
+   "sha256": "3882fcf409aac744"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 107921,
+   "w": 900,
+   "h": 675,
+   "sha256": "a99e278781d96131"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 245242,
+   "w": 900,
+   "h": 675,
+   "sha256": "dc1f2df4df335d17"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 133827,
+   "w": 900,
+   "h": 675,
+   "sha256": "8a7039d10a68eb6c"
+  }
+ ],
+ "photos_available_on_listing": 9
+}
